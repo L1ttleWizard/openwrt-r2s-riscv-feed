@@ -1,1 +1,57 @@
+Package: batctl-default
+Version: 2024.3-r1
+Depends: libc, libnl-tiny1, librt
+Provides: batctl
+Alternatives: 200:/usr/sbin/batctl:/usr/libexec/batctl-default
+License: GPL-2.0-only ISC MIT
+Section: net
+URL: https://www.open-mesh.org/
+Architecture: riscv64_riscv64
+Installed-Size: 112640
+Filename: batctl-default_2024.3-r1_riscv64_riscv64.ipk
+Size: 48503
+SHA256sum: 1f93de7aadd0a4310a389fbdc40bd58abeba255d3fb1ab5564ee2f5ba806a18a
+Description:  batctl is a more intuitive managment utility for B.A.T.M.A.N.-Advanced.
+ It is an easier method for configuring batman-adv and provides some
+ additional tools for debugging as well. This package builds
+ version 2024.3 of the user space utility.
+ Standard subcommands for configuration and online debugging are enabled.
+
+Package: batctl-full
+Version: 2024.3-r1
+Depends: libc, libnl-tiny1, librt
+Provides: batctl
+Alternatives: 300:/usr/sbin/batctl:/usr/libexec/batctl-full
+License: GPL-2.0-only ISC MIT
+Section: net
+URL: https://www.open-mesh.org/
+Architecture: riscv64_riscv64
+Installed-Size: 122880
+Filename: batctl-full_2024.3-r1_riscv64_riscv64.ipk
+Size: 54953
+SHA256sum: 38471b55b622a3403f5b817442f25aa4a53b76599b863620010f12558a0b0a83
+Description:  batctl is a more intuitive managment utility for B.A.T.M.A.N.-Advanced.
+ It is an easier method for configuring batman-adv and provides some
+ additional tools for debugging as well. This package builds
+ version 2024.3 of the user space utility.
+ Subcommands for configuration, online and offline debugging are enabled.
+
+Package: batctl-tiny
+Version: 2024.3-r1
+Depends: libc, libnl-tiny1, librt
+Provides: batctl
+Alternatives: 100:/usr/sbin/batctl:/usr/libexec/batctl-tiny
+License: GPL-2.0-only ISC MIT
+Section: net
+URL: https://www.open-mesh.org/
+Architecture: riscv64_riscv64
+Installed-Size: 51200
+Filename: batctl-tiny_2024.3-r1_riscv64_riscv64.ipk
+Size: 17266
+SHA256sum: 40dfe75af389962703a4714a5e44d9d116bd01d6c9e167eb531405de0128cc98
+Description:  batctl is a more intuitive managment utility for B.A.T.M.A.N.-Advanced.
+ It is an easier method for configuring batman-adv and provides some
+ additional tools for debugging as well. This package builds
+ version 2024.3 of the user space utility.
+ Only configuration relevant subcommands are enabled.
 

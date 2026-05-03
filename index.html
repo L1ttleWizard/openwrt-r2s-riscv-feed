@@ -1,0 +1,40 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>OpenWrt Orange Pi R2S RISC-V Feed</title>
+</head>
+<body>
+  <h1>OpenWrt Orange Pi R2S RISC-V Feed</h1>
+
+  <h2>Firmware</h2>
+  <ul>
+    <li><a href="firmware/openwrt-ky-riscv64-x1_orangepi-r2s-squashfs-sysupgrade.img.gz">R2S squashfs sysupgrade</a></li>
+    <li><a href="firmware/openwrt-ky-riscv64-x1_orangepi-r2s-ext4-sysupgrade.img.gz">R2S ext4 sysupgrade</a></li>
+    <li><a href="firmware/openwrt-ky-riscv64-x1_orangepi-r2s.manifest">R2S manifest</a></li>
+  </ul>
+
+  <h2>Package Feeds</h2>
+  <pre>
+src/gz github_target https://YOURUSER.github.io/YOURREPO/targets/ky/riscv64/packages
+src/gz github_base https://YOURUSER.github.io/YOURREPO/packages/riscv64_riscv64/base
+src/gz github_packages https://YOURUSER.github.io/YOURREPO/packages/riscv64_riscv64/packages
+src/gz github_luci https://YOURUSER.github.io/YOURREPO/packages/riscv64_riscv64/luci
+src/gz github_routing https://YOURUSER.github.io/YOURREPO/packages/riscv64_riscv64/routing
+  </pre>
+
+  <h2>Direct Package Index Links</h2>
+  <ul>
+    <li><a href="targets/ky/riscv64/packages/Packages.gz">target packages</a></li>
+    <li><a href="packages/riscv64_riscv64/base/Packages.gz">base packages</a></li>
+    <li><a href="packages/riscv64_riscv64/packages/Packages.gz">packages feed</a></li>
+    <li><a href="packages/riscv64_riscv64/luci/Packages.gz">luci feed</a></li>
+    <li><a href="packages/riscv64_riscv64/routing/Packages.gz">routing feed</a></li>
+  </ul>
+
+  <h2>Signing Key</h2>
+  <ul>
+    <li><a href="keys/key-build.pub">key-build.pub</a></li>
+  </ul>
+</body>
+</html>
