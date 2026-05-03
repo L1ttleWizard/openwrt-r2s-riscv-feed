@@ -1,0 +1,33 @@
+Package: attr
+Version: 2.5.2-r3
+Depends: libc, libattr
+License: GPL-2.0-or-later
+Section: utils
+URL: http://savannah.nongnu.org/projects/attr
+CPE-ID: cpe:/a:attr_project:attr
+Architecture: riscv64_riscv64
+Installed-Size: 51200
+Filename: attr_2.5.2-r3_riscv64_riscv64.ipk
+Size: 13885
+SHA256sum: 9cca4ccc3ef425fbea1ea9377939fc019053c16c58c36aa56e4b8e799ca01236
+Description:  Extended attributes support
+ This package provides xattr manipulation utilities
+ - attr
+ - getfattr
+ - setfattr
+
+Package: libattr
+Version: 2.5.2-r3
+Depends: libc
+License: LGPL-2.1-or-later
+Section: libs
+URL: http://savannah.nongnu.org/projects/attr
+CPE-ID: cpe:/a:attr_project:attr
+Architecture: riscv64_riscv64
+Installed-Size: 30720
+Filename: libattr_2.5.2-r3_riscv64_riscv64.ipk
+Size: 7760
+SHA256sum: 6ce7add3211d73888b87600e8140cfa3586ae803abbbce6523323749e65aeebe
+Description:  Extended attributes support
+ This package provides libattr
+

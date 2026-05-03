@@ -1,0 +1,345 @@
+Package: ca-bundle
+Version: 20240203-r1
+Depends: libc
+Provides: ca-certs
+License: GPL-2.0-or-later MPL-2.0
+Section: base
+Architecture: all
+Installed-Size: 225280
+Filename: ca-bundle_20240203-r1_all.ipk
+Size: 128163
+SHA256sum: e648f53a4aee18cb4705be91fe7326a1957a30376d340ff7cdc2e8d2d159acf2
+Description:  System CA certificates as a bundle
+
+Package: ca-certificates
+Version: 20240203-r1
+Depends: libc
+Provides: ca-certs
+License: GPL-2.0-or-later MPL-2.0
+Section: base
+Architecture: all
+Installed-Size: 409600
+Filename: ca-certificates_20240203-r1_all.ipk
+Size: 139152
+SHA256sum: abd703bfe8308855a467e0361cbd9d8eb587af1849938b4fcea37bc1e592a251
+Description:  System CA certificates
+
+Package: jansson4
+Version: 2.14-r3
+Depends: libc
+Provides: jansson
+License: MIT
+Section: libs
+URL: http://www.digip.org/jansson/
+ABIVersion: 4
+CPE-ID: cpe:/a:jansson_project:jansson
+Architecture: riscv64_riscv64
+Installed-Size: 61440
+Filename: jansson4_2.14-r3_riscv64_riscv64.ipk
+Size: 23972
+SHA256sum: 8df1d210760f381b7edfa30e9ae22a5ed7098f374745dbd0520c66fc275d6136
+Description:  Jansson is a C library for encoding, decoding and manipulating JSON data
+
+Package: libcap-bin
+Version: 2.69-r1
+Depends: libc, libcap
+License: GPL-2.0-only
+Section: libs
+URL: https://www.kernel.org/pub/linux/libs/security/linux-privs/libcap2/
+CPE-ID: cpe:/a:libcap_project:libcap
+Architecture: riscv64_riscv64
+Installed-Size: 71680
+Filename: libcap-bin_2.69-r1_riscv64_riscv64.ipk
+Size: 22756
+SHA256sum: 802c423aa6511e4f8d5be7a0c3618c8c06d4bf52796dc1959850ea64481f441f
+Description:  Linux capabilities
+ .
+ This package contains the libcap utilities.
+
+Package: libcap
+Version: 2.69-r1
+Depends: libc
+License: GPL-2.0-only
+Section: libs
+URL: https://www.kernel.org/pub/linux/libs/security/linux-privs/libcap2/
+CPE-ID: cpe:/a:libcap_project:libcap
+Architecture: riscv64_riscv64
+Installed-Size: 40960
+Filename: libcap_2.69-r1_riscv64_riscv64.ipk
+Size: 16641
+SHA256sum: 26ee42474c1bfcf6f79ec273bcb099534c412ad9c0881b60300f3e860b6e9159
+Description:  Linux capabilities library library
+
+Package: libgmp10
+Version: 6.3.0-r1
+Depends: libc
+Provides: libgmp
+License: GPL-2.0-or-later
+Section: libs
+URL: http://gmplib.org/
+ABIVersion: 10
+CPE-ID: cpe:/a:gmplib:gmp
+Architecture: riscv64_riscv64
+Installed-Size: 378880
+Filename: libgmp10_6.3.0-r1_riscv64_riscv64.ipk
+Size: 226614
+SHA256sum: 4479240ce917b25270f7f1ff5a315ad1d2b4eac7026152781b23db2771d36d59
+Description:  GMP is a free library for arbitrary precision arithmetic, operating on
+ signed integers, rational numbers, and floating point numbers.
+
+Package: libltdl7
+Version: 2.4.7-r1
+Depends: libc
+Provides: libltdl
+License: GPL-2.0+
+Section: libs
+URL: http://www.gnu.org/software/libtool/
+ABIVersion: 7
+CPE-ID: cpe:/a:gnu:libtool
+Architecture: riscv64_riscv64
+Installed-Size: 40960
+Filename: libltdl7_2.4.7-r1_riscv64_riscv64.ipk
+Size: 15431
+SHA256sum: a95a8933a6dc600a6215d3dc4caeb5626700c0b7c95188a9cfe6d87591155a4b
+Description:  A generic dynamic object loading library
+
+Package: libmbedtls21
+Version: 3.6.2-r1
+Depends: libc
+Provides: libmbedtls
+License: GPL-2.0-or-later
+Section: libs
+URL: https://www.trustedfirmware.org/projects/mbed-tls/
+ABIVersion: 21
+CPE-ID: cpe:/a:arm:mbed_tls
+Architecture: riscv64_riscv64
+Installed-Size: 604160
+Filename: libmbedtls21_3.6.2-r1_riscv64_riscv64.ipk
+Size: 332027
+SHA256sum: fc66a7d225954f27ed303720e261593f44737cdda18619adcf846e8c94a5a29b
+Description:  The aim of the mbedtls project is to provide a quality, open-source
+ cryptographic library written in C and targeted at embedded systems.
+ This package contains the mbedtls library.
+
+Package: libmnl0
+Version: 1.0.5-r1
+Depends: libc
+Provides: libmnl
+License: LGPL-2.1+
+Section: libs
+URL: http://www.netfilter.org/projects/libmnl/
+ABIVersion: 0
+CPE-ID: cpe:/a:netfilter:libmnl
+Architecture: riscv64_riscv64
+Installed-Size: 20480
+Filename: libmnl0_1.0.5-r1_riscv64_riscv64.ipk
+Size: 8367
+SHA256sum: 720c98ad17350761547ebe626ec0841e06e9e8552be7e342641a9b72b03e9cc6
+Description:  libmnl is a minimalistic user-space library oriented to Netlink developers.
+ There are a lot of common tasks in parsing, validating, constructing of
+ both the Netlink header and TLVs that are repetitive and easy to get wrong.
+ This library aims to provide simple helpers that allows you to re-use code
+ and to avoid re-inventing the wheel. The main features of this library are:
+ .
+ * Small: the shared library requires around 30KB for an x86-based computer.
+ .
+ * Simple: this library avoids complexity and elaborated abstractions that
+ tend to hide Netlink details.
+ .
+ * Easy to use: the library simplifies the work for Netlink-wise developers.
+ It provides functions to make socket handling, message building, validating,
+ parsing and sequence tracking, easier.
+ .
+ * Easy to re-use: you can use the library to build your own abstraction layer
+ on top of this library.
+ .
+ * Decoupling: the interdependency of the main bricks that compose the library
+ is reduced, i.e. the library provides many helpers, but the programmer is not
+ forced to use them.
+
+Package: libnfnetlink0
+Version: 1.0.2-r1
+Depends: libc
+Provides: libnfnetlink
+License: GPL-2.0+
+Section: libs
+URL: http://netfilter.org/projects/libnfnetlink/
+ABIVersion: 0
+CPE-ID: cpe:/a:netfilter:libnfnetlink
+Architecture: riscv64_riscv64
+Installed-Size: 30720
+Filename: libnfnetlink0_1.0.2-r1_riscv64_riscv64.ipk
+Size: 12260
+SHA256sum: 3b4bcdfe74c316cfa1f69b196ef744b44ac3357360ebde506d3243080d63e46e
+Description:  libnfnetlink is is the low-level library for netfilter related kernel/userspace communication.
+ It provides a generic messaging infrastructure for in-kernel netfilter subsystems
+ (such as nfnetlink_log, nfnetlink_queue, nfnetlink_conntrack) and their respective users
+ and/or management tools in userspace.
+
+Package: libopenssl-conf
+Version: 3.0.15-r1
+Depends: libc, libopenssl3
+License: Apache-2.0
+Section: libs
+URL: https://www.openssl.org/
+CPE-ID: cpe:/a:openssl:openssl
+Architecture: riscv64_riscv64
+Installed-Size: 20480
+Filename: libopenssl-conf_3.0.15-r1_riscv64_riscv64.ipk
+Size: 6485
+SHA256sum: c6a8a3079d2eb2c2d61c1d6b2161e35946bc19937dd7cb0eee1e2550d15be1c3
+Description:  The OpenSSL Project is a collaborative effort to develop a robust,
+ commercial-grade, full-featured, and Open Source toolkit implementing the
+ Transport Layer Security (TLS) protocol as well as a full-strength
+ general-purpose cryptography library.
+ This package installs the OpenSSL configuration file /etc/ssl/openssl.cnf.
+
+Package: libopenssl-legacy
+Version: 3.0.15-r1
+Depends: libc, libopenssl3, libopenssl-conf
+License: Apache-2.0
+Section: libs
+URL: https://www.openssl.org/
+CPE-ID: cpe:/a:openssl:openssl
+Architecture: riscv64_riscv64
+Installed-Size: 102400
+Filename: libopenssl-legacy_3.0.15-r1_riscv64_riscv64.ipk
+Size: 33225
+SHA256sum: ef1da387f5cec6946f3c077c880464e69de3beacb0ba76413578989030076425
+Description:  The OpenSSL legacy provider supplies OpenSSL implementations of algorithms that
+ have been deemed legacy. Such algorithms have commonly fallen out of use, have
+ been deemed insecure by the cryptography community, or something similar.  See
+ https://www.openssl.org/docs/man3.0/man7/OSSL_PROVIDER-legacy.html
+
+Package: libopenssl3
+Version: 3.0.15-r1
+Depends: libc
+Provides: libopenssl
+License: Apache-2.0
+Section: libs
+URL: https://www.openssl.org/
+ABIVersion: 3
+CPE-ID: cpe:/a:openssl:openssl
+Architecture: riscv64_riscv64
+Installed-Size: 3502080
+Filename: libopenssl3_3.0.15-r1_riscv64_riscv64.ipk
+Size: 1490081
+SHA256sum: 3d045825fe1f0ec7150d9d3eb95c76cc87bfbe17adeec39087a6cfdc56a3458a
+Description:  The OpenSSL Project is a collaborative effort to develop a robust,
+ commercial-grade, full-featured, and Open Source toolkit implementing the
+ Transport Layer Security (TLS) protocol as well as a full-strength
+ general-purpose cryptography library.
+ This package contains the OpenSSL shared libraries, needed by other programs.
+
+Package: libsepol
+Version: 3.5-r1
+Depends: libc
+Section: libs
+URL: http://selinuxproject.org/page/Main_Page
+CPE-ID: cpe:/a:selinuxproject:libsepol
+Architecture: riscv64_riscv64
+Installed-Size: 532480
+Filename: libsepol_3.5-r1_riscv64_riscv64.ipk
+Size: 260939
+SHA256sum: 9586b61d07c1108374d08a39743e256cd4917c46421bc654ccecf9da362fc186
+Description:  Libsepol is the binary policy manipulation library. It doesn't
+ depend upon or use any of the other SELinux components.
+
+Package: libtraceevent-extra
+Version: 1.8.2-r1
+Depends: libc
+Section: libs
+Architecture: riscv64_riscv64
+Installed-Size: 71680
+Filename: libtraceevent-extra_1.8.2-r1_riscv64_riscv64.ipk
+Size: 12594
+SHA256sum: 5dfe2a82f38b42c3b1ab3ab698267ca0afd3bfc6d743762f7d5eccfae67e9b11
+Description:  Extra plugins for libtraceevent
+
+Package: libtraceevent0
+Version: 1.8.2-r1
+Depends: libc
+Provides: libtraceevent
+Section: libs
+URL: https://git.kernel.org/pub/scm/libs/libtrace/libtraceevent.git
+ABIVersion: 0
+Architecture: riscv64_riscv64
+Installed-Size: 184320
+Filename: libtraceevent0_1.8.2-r1_riscv64_riscv64.ipk
+Size: 64896
+SHA256sum: 61b25dac26537c38573e627eeee2fea341d5c66fce78b394ac3ca9d3be94796a
+Description:  The libtraceevent library provides APIs to access kernel tracepoint events, located in
+ the tracefs file system under the events directory.
+
+Package: musl-fts
+Version: 1.2.7-r1
+Depends: libc, libpthread
+License: LGPL-2.1
+Section: libs
+URL: https://github.com/pullmoll/musl-fts
+Architecture: riscv64_riscv64
+Installed-Size: 20480
+Filename: musl-fts_1.2.7-r1_riscv64_riscv64.ipk
+Size: 5679
+SHA256sum: 2b7262fe5751dccb6d9252300a70a541812c0e6050dcbd31256500394771eb66
+Description:  The musl-fts package implements the fts(3) functions fts_open, fts_read, fts_children, fts_set and fts_close, which are missing in musl libc.
+
+Package: openssl-util
+Version: 3.0.15-r1
+Depends: libc, libopenssl3, libopenssl-conf
+License: Apache-2.0
+Section: utils
+URL: https://www.openssl.org/
+CPE-ID: cpe:/a:openssl:openssl
+Architecture: riscv64_riscv64
+Installed-Size: 696320
+Filename: openssl-util_3.0.15-r1_riscv64_riscv64.ipk
+Size: 311095
+SHA256sum: 5cb66de3db94c39c380348a4c4bde01332a9df78345f8f5eb4d3ddec537aecd0
+Description:  The OpenSSL Project is a collaborative effort to develop a robust,
+ commercial-grade, full-featured, and Open Source toolkit implementing the
+ Transport Layer Security (TLS) protocol as well as a full-strength
+ general-purpose cryptography library.
+ This package contains the OpenSSL command-line utility.
+
+Package: openwrt-keyring
+Version: 2024.11.01~fbae29d7-r2
+Depends: libc
+Provides: lede-keyring
+License: GPL-2.0
+Section: base
+URL: https://openwrt.org/docs/guide-user/security/signatures
+Architecture: riscv64_riscv64
+Installed-Size: 10240
+Filename: openwrt-keyring_2024.11.01~fbae29d7-r2_riscv64_riscv64.ipk
+Size: 1124
+SHA256sum: 3a58acbdc9b2fd8dfb92254d57e412f6eb1bbb5156699dd421068e7f8d4e6f64
+Description:  The keyring of with the developer using and gpg public keys.
+
+Package: r8152-firmware
+Version: 20241110-r1
+Depends: libc
+Section: firmware
+URL: http://git.kernel.org/cgit/linux/kernel/git/firmware/linux-firmware.git
+Architecture: riscv64_riscv64
+Installed-Size: 30720
+Filename: r8152-firmware_20241110-r1_riscv64_riscv64.ipk
+Size: 10920
+SHA256sum: f29cd8144e58e73483d95b514d4c339ff1804085f65c45ddc12d42497f2682ca
+Description:  RealTek RTL8152 firmware
+
+Package: zlib
+Version: 1.3.1-r1
+Depends: libc
+License: Zlib
+Section: libs
+URL: http://www.zlib.net/
+CPE-ID: cpe:/a:gnu:zlib
+Architecture: riscv64_riscv64
+Installed-Size: 81920
+Filename: zlib_1.3.1-r1_riscv64_riscv64.ipk
+Size: 41844
+SHA256sum: 10fe1ecc23772d2a346403ade0f7f1c6737a506d487d67cd7c71928fcb8f271d
+Description:  zlib is a lossless data-compression library.
+ This package includes the shared library.
+

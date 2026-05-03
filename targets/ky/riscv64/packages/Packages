@@ -1,0 +1,587 @@
+Package: kmod-asn1-decoder
+Version: 6.6.73-r1
+Depends: kernel (=6.6.73~4cd611f8037b31fb57a49a10d95b6ccb-r1)
+License: GPL-2.0-only
+Section: kernel
+Architecture: riscv64_riscv64
+Installed-Size: 10240
+Filename: kmod-asn1-decoder_6.6.73-r1_riscv64_riscv64.ipk
+Size: 838
+SHA256sum: 1cd98f659a0aed650fcb3629139a3f6ead5cfa82a287d2fda988fc3812742908
+Description:  Simple ASN1 decoder
+
+Package: kmod-crypto-crc32c
+Version: 6.6.73-r1
+Depends: kernel (=6.6.73~4cd611f8037b31fb57a49a10d95b6ccb-r1), kmod-crypto-hash
+License: GPL-2.0-only
+Section: kernel
+Architecture: riscv64_riscv64
+Installed-Size: 10240
+Filename: kmod-crypto-crc32c_6.6.73-r1_riscv64_riscv64.ipk
+Size: 991
+SHA256sum: 0e1a3734b562c21876a09eca391e5f7805aa56a623204481ec95a27ac9e164cd
+Description:  CRC32c CRC module
+
+Package: kmod-crypto-hash
+Version: 6.6.73-r1
+Depends: kernel (=6.6.73~4cd611f8037b31fb57a49a10d95b6ccb-r1)
+License: GPL-2.0-only
+Section: kernel
+Architecture: riscv64_riscv64
+Installed-Size: 10240
+Filename: kmod-crypto-hash_6.6.73-r1_riscv64_riscv64.ipk
+Size: 992
+SHA256sum: 23f2ea37a8019afc3ec9ca0e860b118b7679b54f01427858d8e1eb5082de2369
+Description:  CryptoAPI hash support
+
+Package: kmod-crypto-sha256
+Version: 6.6.73-r1
+Depends: kernel (=6.6.73~4cd611f8037b31fb57a49a10d95b6ccb-r1), kmod-crypto-hash
+License: GPL-2.0-only
+Section: kernel
+Architecture: riscv64_riscv64
+Installed-Size: 10240
+Filename: kmod-crypto-sha256_6.6.73-r1_riscv64_riscv64.ipk
+Size: 959
+SHA256sum: 4571b6f77cd4f603e18de350f2ad69529c733fedb66137dbcfd0780555a01909
+Description:  SHA224 SHA256 digest CryptoAPI module
+
+Package: kmod-gpio-button-hotplug
+Version: 6.6.73-r5
+Depends: kernel (=6.6.73~bbb0bb52a6d06d7d3158d3a8ea413875-r1)
+License: GPL-2.0
+Section: kernel
+Architecture: riscv64_riscv64
+Installed-Size: 40960
+Filename: kmod-gpio-button-hotplug_6.6.73-r5_riscv64_riscv64.ipk
+Size: 8828
+SHA256sum: b21eff91de779c81f7bdaad550bd33cff8597cbeb9d96fdf1dbfb8c58ca01f7d
+Description:  This is a replacement for the following in-kernel drivers:
+ 1) gpio_keys (KEYBOARD_GPIO)
+ 2) gpio_keys_polled (KEYBOARD_GPIO_POLLED)
+ 
+ Instead of generating input events (like in-kernel drivers do) it generates
+ uevent-s and broadcasts them. This allows disabling input subsystem which is
+ an overkill for OpenWrt simple needs.
+
+Package: kmod-inet-diag
+Version: 6.6.73-r1
+Depends: kernel (=6.6.73~4cd611f8037b31fb57a49a10d95b6ccb-r1)
+License: GPL-2.0-only
+Section: kernel
+Architecture: riscv64_riscv64
+Installed-Size: 30720
+Filename: kmod-inet-diag_6.6.73-r1_riscv64_riscv64.ipk
+Size: 5776
+SHA256sum: de6b0f6b694a07d2c5bcbb1ccbd7d24a62bfd542c5995246cc169f0858dce7f1
+Description:  Support for INET (TCP, DCCP, etc) socket monitoring interface used by
+ native Linux tools such as ss.
+
+Package: kmod-lib-crc-ccitt
+Version: 6.6.73-r1
+Depends: kernel (=6.6.73~4cd611f8037b31fb57a49a10d95b6ccb-r1)
+License: GPL-2.0-only
+Section: kernel
+Architecture: riscv64_riscv64
+Installed-Size: 20480
+Filename: kmod-lib-crc-ccitt_6.6.73-r1_riscv64_riscv64.ipk
+Size: 3057
+SHA256sum: 5e88f366c77c442aa6b7fff702bd2f164dee6d8d1f0a073bd3603b7d0aeffd5d
+Description:  Kernel module for CRC-CCITT support
+
+Package: kmod-lib-crc32c
+Version: 6.6.73-r1
+Depends: kernel (=6.6.73~4cd611f8037b31fb57a49a10d95b6ccb-r1), kmod-crypto-crc32c
+License: GPL-2.0-only
+Section: kernel
+Architecture: riscv64_riscv64
+Installed-Size: 10240
+Filename: kmod-lib-crc32c_6.6.73-r1_riscv64_riscv64.ipk
+Size: 943
+SHA256sum: 4db53f32aeba0a66f6f67b9b684ab59073627307889fcf5c2d45383422626954
+Description:  Kernel module for CRC32 support
+
+Package: kmod-lib-textsearch
+Version: 6.6.73-r1
+Depends: kernel (=6.6.73~4cd611f8037b31fb57a49a10d95b6ccb-r1)
+License: GPL-2.0-only
+Section: kernel
+Architecture: riscv64_riscv64
+Installed-Size: 10240
+Filename: kmod-lib-textsearch_6.6.73-r1_riscv64_riscv64.ipk
+Size: 938
+SHA256sum: 69c90a125a4a3645cce2a43cb6b56b3851443f77f6392133f8a8f8ee12bc600c
+Description:  Textsearch support
+
+Package: kmod-mdio-netlink
+Version: 6.6.73.1.3.1-r2
+Depends: kernel (=6.6.73~bbb0bb52a6d06d7d3158d3a8ea413875-r1)
+License: GPL-2.0-only
+Section: kernel
+URL: https://github.com/wkz/mdio-tools.git
+Architecture: riscv64_riscv64
+Installed-Size: 30720
+Filename: kmod-mdio-netlink_6.6.73.1.3.1-r2_riscv64_riscv64.ipk
+Size: 6004
+SHA256sum: 9b7e3f4f417f966f14b6ccd821e5b5567b3a8148c5d48b3c7b44e40ceaebd945
+Description:  mdio-netlink Linux MDIO netlink kernel module
+
+Package: kmod-mii
+Version: 6.6.73-r1
+Depends: kernel (=6.6.73~4cd611f8037b31fb57a49a10d95b6ccb-r1)
+License: GPL-2.0-only
+Section: kernel
+Architecture: riscv64_riscv64
+Installed-Size: 10240
+Filename: kmod-mii_6.6.73-r1_riscv64_riscv64.ipk
+Size: 963
+SHA256sum: ea23bafc61a3b800076ba89db94e7265956457abba42fbe26cd8ac762a1cf6a7
+Description:  MII library
+
+Package: kmod-mtd-rw
+Version: 6.6.73.2021.02.28~e8776739-r1
+Depends: kernel (=6.6.73~bbb0bb52a6d06d7d3158d3a8ea413875-r1)
+License: GPL-2.0
+Section: kernel
+Architecture: riscv64_riscv64
+Installed-Size: 20480
+Filename: kmod-mtd-rw_6.6.73.2021.02.28~e8776739-r1_riscv64_riscv64.ipk
+Size: 2809
+SHA256sum: 9db15b77ffd2a7b80995f8324bbe0e4b7285b2e76f98088e8b0b5a1e42dfaa37
+Description:  A kernel module that temporarily makes all MTD partitions writeable.
+
+Package: kmod-nf-conntrack6
+Version: 6.6.73-r1
+Depends: kernel (=6.6.73~4cd611f8037b31fb57a49a10d95b6ccb-r1), kmod-nf-conntrack
+License: GPL-2.0-only
+Section: kernel
+Architecture: riscv64_riscv64
+Installed-Size: 10240
+Filename: kmod-nf-conntrack6_6.6.73-r1_riscv64_riscv64.ipk
+Size: 846
+SHA256sum: cca62f501f828b219061f09e7c24087c435ff1e8294b3741dd7ab50ee304d7e2
+Description:  Netfilter IPv6 connection tracking
+
+Package: kmod-nf-conntrack
+Version: 6.6.73-r1
+Depends: kernel (=6.6.73~4cd611f8037b31fb57a49a10d95b6ccb-r1)
+License: GPL-2.0-only
+Section: kernel
+Architecture: riscv64_riscv64
+Installed-Size: 10240
+Filename: kmod-nf-conntrack_6.6.73-r1_riscv64_riscv64.ipk
+Size: 1101
+SHA256sum: af7b0a04fb85946a988157cddf2730fe7fe2d31898b34918757276d603697c58
+Description:  Netfilter connection tracking
+
+Package: kmod-nf-flow
+Version: 6.6.73-r1
+Depends: kernel (=6.6.73~4cd611f8037b31fb57a49a10d95b6ccb-r1), kmod-nf-conntrack
+License: GPL-2.0-only
+Section: kernel
+Architecture: riscv64_riscv64
+Installed-Size: 92160
+Filename: kmod-nf-flow_6.6.73-r1_riscv64_riscv64.ipk
+Size: 25649
+SHA256sum: 2e043e2d6d413f2949f68099c5c35731d6a08855b8320c8a219710eec9c0e103
+Description:  Netfilter flowtable support
+
+Package: kmod-nf-log6
+Version: 6.6.73-r1
+Depends: kernel (=6.6.73~4cd611f8037b31fb57a49a10d95b6ccb-r1), kmod-nf-log
+License: GPL-2.0-only
+Section: kernel
+Architecture: riscv64_riscv64
+Installed-Size: 10240
+Filename: kmod-nf-log6_6.6.73-r1_riscv64_riscv64.ipk
+Size: 842
+SHA256sum: 905d24f06ac9c5a14866ec2bc1e49031ebb119ea44a26e5d60d336eed1a58633
+Description:  Netfilter IPV6 Logging
+
+Package: kmod-nf-log
+Version: 6.6.73-r1
+Depends: kernel (=6.6.73~4cd611f8037b31fb57a49a10d95b6ccb-r1)
+License: GPL-2.0-only
+Section: kernel
+Architecture: riscv64_riscv64
+Installed-Size: 10240
+Filename: kmod-nf-log_6.6.73-r1_riscv64_riscv64.ipk
+Size: 837
+SHA256sum: 8dd039150e7e99a07905106f634037486c4820e64a93b3202eec595021292aa2
+Description:  Netfilter Logging
+
+Package: kmod-nf-nat
+Version: 6.6.73-r1
+Depends: kernel (=6.6.73~4cd611f8037b31fb57a49a10d95b6ccb-r1), kmod-nf-conntrack
+License: GPL-2.0-only
+Section: kernel
+Architecture: riscv64_riscv64
+Installed-Size: 10240
+Filename: kmod-nf-nat_6.6.73-r1_riscv64_riscv64.ipk
+Size: 843
+SHA256sum: 49c06401b7247876ce80c861184ce9742a9285f4c4697fdf20f98574dd517651
+Description:  Netfilter NAT
+
+Package: kmod-nf-nathelper-extra
+Version: 6.6.73-r1
+Depends: kernel (=6.6.73~4cd611f8037b31fb57a49a10d95b6ccb-r1), kmod-nf-nat, kmod-lib-textsearch, kmod-asn1-decoder
+License: GPL-2.0-only
+Section: kernel
+Architecture: riscv64_riscv64
+Installed-Size: 317440
+Filename: kmod-nf-nathelper-extra_6.6.73-r1_riscv64_riscv64.ipk
+Size: 80975
+SHA256sum: 749b273513ca1e536776996ebba715fc77f966ad0bdae86b39c8ed5332c6c70f
+Description:  Extra Netfilter (IPv4) Conntrack and NAT helpers
+ Includes:
+ - amanda
+ - h323
+ - irc
+ - mms
+ - pptp
+ - proto_gre
+ - sip
+ - snmp_basic
+ - tftp
+ - broadcast
+
+Package: kmod-nf-nathelper
+Version: 6.6.73-r1
+Depends: kernel (=6.6.73~4cd611f8037b31fb57a49a10d95b6ccb-r1), kmod-nf-nat
+License: GPL-2.0-only
+Section: kernel
+Architecture: riscv64_riscv64
+Installed-Size: 10240
+Filename: kmod-nf-nathelper_6.6.73-r1_riscv64_riscv64.ipk
+Size: 875
+SHA256sum: 13e87ac16183ca312301eb8ba08ecaf8ebab4883c483a0053240529ab9c3edff
+Description:  Default Netfilter (IPv4) Conntrack and NAT helpers
+ Includes:
+ - ftp
+
+Package: kmod-nf-reject6
+Version: 6.6.73-r1
+Depends: kernel (=6.6.73~4cd611f8037b31fb57a49a10d95b6ccb-r1)
+License: GPL-2.0-only
+Section: kernel
+Architecture: riscv64_riscv64
+Installed-Size: 10240
+Filename: kmod-nf-reject6_6.6.73-r1_riscv64_riscv64.ipk
+Size: 840
+SHA256sum: 41634d43bcc82ae1ac54f3ad79c5b2fed9571035cf4e2d2da57b4d8074aaf188
+Description:  Netfilter IPv6 reject support
+
+Package: kmod-nf-reject
+Version: 6.6.73-r1
+Depends: kernel (=6.6.73~4cd611f8037b31fb57a49a10d95b6ccb-r1)
+License: GPL-2.0-only
+Section: kernel
+Architecture: riscv64_riscv64
+Installed-Size: 10240
+Filename: kmod-nf-reject_6.6.73-r1_riscv64_riscv64.ipk
+Size: 839
+SHA256sum: 51c4a39cf0a159151e0b90e1c877934d1c8694ae8efa679efc33d49f34acfb70
+Description:  Netfilter IPv4 reject support
+
+Package: kmod-nfnetlink
+Version: 6.6.73-r1
+Depends: kernel (=6.6.73~4cd611f8037b31fb57a49a10d95b6ccb-r1)
+License: GPL-2.0-only
+Section: kernel
+Architecture: riscv64_riscv64
+Installed-Size: 10240
+Filename: kmod-nfnetlink_6.6.73-r1_riscv64_riscv64.ipk
+Size: 863
+SHA256sum: 1fdfcdff8d2694b7e07bf5dd5fd3b680449519243b0090f1ee253dbd5dbaca01
+Description:  Kernel modules support for a netlink-based userspace interface
+
+Package: kmod-nft-core
+Version: 6.6.73-r1
+Depends: kernel (=6.6.73~4cd611f8037b31fb57a49a10d95b6ccb-r1), kmod-nfnetlink, kmod-nf-reject, kmod-nf-reject6, kmod-nf-conntrack6, kmod-nf-nat, kmod-nf-log, kmod-nf-log6, kmod-lib-crc32c
+License: GPL-2.0-only
+Section: kernel
+Architecture: riscv64_riscv64
+Installed-Size: 10240
+Filename: kmod-nft-core_6.6.73-r1_riscv64_riscv64.ipk
+Size: 895
+SHA256sum: 5d8fb890324eb4fb8bc4d1c1363c484ab831d954c734dbf5aaa07e43f45d703a
+Description:  Kernel module support for nftables
+
+Package: kmod-nft-fib
+Version: 6.6.73-r1
+Depends: kernel (=6.6.73~4cd611f8037b31fb57a49a10d95b6ccb-r1), kmod-nft-core
+License: GPL-2.0-only
+Section: kernel
+Architecture: riscv64_riscv64
+Installed-Size: 30720
+Filename: kmod-nft-fib_6.6.73-r1_riscv64_riscv64.ipk
+Size: 5390
+SHA256sum: bfcbf4f04ab1bbdcf50c2757d3a5594a38400b37a11b5f74e713cc7b4619e36c
+Description:  Netfilter nf_tables fib support
+
+Package: kmod-nft-nat
+Version: 6.6.73-r1
+Depends: kernel (=6.6.73~4cd611f8037b31fb57a49a10d95b6ccb-r1), kmod-nft-core, kmod-nf-nat
+License: GPL-2.0-only
+Section: kernel
+Architecture: riscv64_riscv64
+Installed-Size: 10240
+Filename: kmod-nft-nat_6.6.73-r1_riscv64_riscv64.ipk
+Size: 853
+SHA256sum: 1294c8d68c9c007470c68c2b7541460391b4884396a23483dc79ea53412cd121
+Description:  Netfilter nf_tables NAT support
+
+Package: kmod-nft-offload
+Version: 6.6.73-r1
+Depends: kernel (=6.6.73~4cd611f8037b31fb57a49a10d95b6ccb-r1), kmod-nf-flow, kmod-nft-nat
+License: GPL-2.0-only
+Section: kernel
+Architecture: riscv64_riscv64
+Installed-Size: 30720
+Filename: kmod-nft-offload_6.6.73-r1_riscv64_riscv64.ipk
+Size: 7183
+SHA256sum: 76e8efdd79e35060cacb8baf8b98ba5b268c5a43387eb1507018b55000976d63
+Description:  Netfilter nf_tables routing/NAT offload support
+
+Package: kmod-nls-base
+Version: 6.6.73-r1
+Depends: kernel (=6.6.73~4cd611f8037b31fb57a49a10d95b6ccb-r1)
+License: GPL-2.0-only
+Section: kernel
+Architecture: riscv64_riscv64
+Installed-Size: 10240
+Filename: kmod-nls-base_6.6.73-r1_riscv64_riscv64.ipk
+Size: 857
+SHA256sum: 43f14d05af6f504bdce3616f0cb0edf4efa41c40caf0318f81e37e08c4b7d3fb
+Description:  Kernel module for NLS (Native Language Support)
+
+Package: kmod-ppp
+Version: 6.6.73-r1
+Depends: kernel (=6.6.73~4cd611f8037b31fb57a49a10d95b6ccb-r1), kmod-lib-crc-ccitt, kmod-slhc
+License: GPL-2.0-only
+Section: kernel
+Architecture: riscv64_riscv64
+Installed-Size: 153600
+Filename: kmod-ppp_6.6.73-r1_riscv64_riscv64.ipk
+Size: 41712
+SHA256sum: c764f3502fc51284dcd57f0b382f9f27213b4126a97a0d20545c6532d4a7d0a8
+Description:  Kernel modules for PPP support
+
+Package: kmod-pppoe
+Version: 6.6.73-r1
+Depends: kernel (=6.6.73~4cd611f8037b31fb57a49a10d95b6ccb-r1), kmod-ppp, kmod-pppox
+License: GPL-2.0-only
+Section: kernel
+Architecture: riscv64_riscv64
+Installed-Size: 51200
+Filename: kmod-pppoe_6.6.73-r1_riscv64_riscv64.ipk
+Size: 12129
+SHA256sum: f80f93d9727f76406602f30c8b0bc5d9f778d928922cdc3560664f832d05463c
+Description:  Kernel module for PPPoE (PPP over Ethernet) support
+
+Package: kmod-pppox
+Version: 6.6.73-r1
+Depends: kernel (=6.6.73~4cd611f8037b31fb57a49a10d95b6ccb-r1), kmod-ppp
+License: GPL-2.0-only
+Section: kernel
+Architecture: riscv64_riscv64
+Installed-Size: 20480
+Filename: kmod-pppox_6.6.73-r1_riscv64_riscv64.ipk
+Size: 3247
+SHA256sum: 20fb40cd371e2e9025f883cb89ff6137e81410a247804e92034a0afcb6b0adea
+Description:  Kernel helper module for PPPoE and PPTP support
+
+Package: kmod-siit
+Version: 6.6.73.1.2-r4
+Depends: kernel (=6.6.73~bbb0bb52a6d06d7d3158d3a8ea413875-r1)
+License: GPL-2.0-or-later
+Section: kernel
+Architecture: riscv64_riscv64
+Installed-Size: 30720
+Filename: kmod-siit_6.6.73.1.2-r4_riscv64_riscv64.ipk
+Size: 8377
+SHA256sum: 691d9933399bd841738ef8ec25fb99c688b0a7755f85ce262ebfc00897afcb69
+Description:  Stateless IP ICMP Translation Algorithm
+
+Package: kmod-slhc
+Version: 6.6.73-r1
+Depends: kernel (=6.6.73~4cd611f8037b31fb57a49a10d95b6ccb-r1), kmod-lib-crc-ccitt
+License: GPL-2.0-only
+Section: kernel
+Architecture: riscv64_riscv64
+Installed-Size: 20480
+Filename: kmod-slhc_6.6.73-r1_riscv64_riscv64.ipk
+Size: 6505
+SHA256sum: fabdcaca62107bc136e78fa8a03bdc6298a54eae331d5ee37034189f44a36ee2
+Description:  Serial Line Header Compression
+
+Package: kmod-trelay
+Version: 6.6.73-r2
+Depends: kernel (=6.6.73~bbb0bb52a6d06d7d3158d3a8ea413875-r1)
+Section: kernel
+Architecture: riscv64_riscv64
+Installed-Size: 30720
+Filename: kmod-trelay_6.6.73-r2_riscv64_riscv64.ipk
+Size: 5355
+SHA256sum: 8e02802fc5c2fa601d06d2700924cffd3e0593f0fbf58d655635b147e428eebe
+Description:  trelay relays ethernet packets between two devices (similar to a bridge), but
+ without any MAC address checks. This makes it possible to bridge client mode
+ or ad-hoc mode wifi devices to ethernet VLANs, assuming the remote end uses
+ the same source MAC address as the device that packets are supposed to exit
+ from.
+
+Package: kmod-ubootenv-nvram
+Version: 6.6.73-r1
+Depends: kernel (=6.6.73~bbb0bb52a6d06d7d3158d3a8ea413875-r1)
+License: GPL-2.0
+Section: kernel
+Architecture: riscv64_riscv64
+Installed-Size: 20480
+Filename: kmod-ubootenv-nvram_6.6.73-r1_riscv64_riscv64.ipk
+Size: 2990
+SHA256sum: f2f291c71ba35c6ddd1e2cada000818d917c9f346310d27314df9e46f3e1e68f
+Description:  Support vendor modified U-Boot storing the environment
+ in RAM.  This driver exports the environment memory
+ region as a misc device named "ubootenv", pretending
+ it is a NOR mtd device to let existing userspace tools
+ work without modifications.
+
+Package: kmod-usb-core
+Version: 6.6.73-r1
+Depends: kernel (=6.6.73~4cd611f8037b31fb57a49a10d95b6ccb-r1), kmod-nls-base
+License: GPL-2.0-only
+Section: kernel
+Architecture: riscv64_riscv64
+Installed-Size: 10240
+Filename: kmod-usb-core_6.6.73-r1_riscv64_riscv64.ipk
+Size: 983
+SHA256sum: 439dfbd434e6d16171416972319ccfeaaee091e70fe06f2bf2ceaba59eabe0a1
+Description:  Kernel support for USB
+
+Package: kmod-usb-net-cdc-ether
+Version: 6.6.73-r1
+Depends: kernel (=6.6.73~4cd611f8037b31fb57a49a10d95b6ccb-r1), kmod-usb-net
+License: GPL-2.0-only
+Section: kernel
+Architecture: riscv64_riscv64
+Installed-Size: 10240
+Filename: kmod-usb-net-cdc-ether_6.6.73-r1_riscv64_riscv64.ipk
+Size: 956
+SHA256sum: 58fc039b95fc802369fde61066f5f9e0f817da9c29d6a37e33f631013769c72d
+Description:  Kernel support for USB CDC Ethernet devices
+
+Package: kmod-usb-net-cdc-ncm
+Version: 6.6.73-r1
+Depends: kernel (=6.6.73~4cd611f8037b31fb57a49a10d95b6ccb-r1), kmod-usb-net, kmod-usb-net-cdc-ether
+License: GPL-2.0-only
+Section: kernel
+Architecture: riscv64_riscv64
+Installed-Size: 61440
+Filename: kmod-usb-net-cdc-ncm_6.6.73-r1_riscv64_riscv64.ipk
+Size: 16984
+SHA256sum: 5069cdf8563dcc7011d1d25a87ed323ad037e774495badf3002f2a51ce813449
+Description:  Kernel support for CDC NCM connections
+
+Package: kmod-usb-net-rtl8152
+Version: 6.6.73-r1
+Depends: kernel (=6.6.73~4cd611f8037b31fb57a49a10d95b6ccb-r1), r8152-firmware, kmod-crypto-sha256, kmod-usb-net-cdc-ncm, kmod-usb-net
+License: GPL-2.0-only
+Section: kernel
+Architecture: riscv64_riscv64
+Installed-Size: 266240
+Filename: kmod-usb-net-rtl8152_6.6.73-r1_riscv64_riscv64.ipk
+Size: 67527
+SHA256sum: db8eb395d46814741c075bc7bf616c1e144be04f345fb8802bffd72b29bdd7bf
+Description:  Kernel module for USB-to-Ethernet Realtek 8152 USB2.0/3.0 convertors
+
+Package: kmod-usb-net
+Version: 6.6.73-r1
+Depends: kernel (=6.6.73~4cd611f8037b31fb57a49a10d95b6ccb-r1), kmod-mii, kmod-usb-core
+License: GPL-2.0-only
+Section: kernel
+Architecture: riscv64_riscv64
+Installed-Size: 10240
+Filename: kmod-usb-net_6.6.73-r1_riscv64_riscv64.ipk
+Size: 948
+SHA256sum: 02d94887f52f24b3adc6506a09fd21c0668bbc156a0a5c374684369354be0362
+Description:  Kernel modules for USB-to-Ethernet convertors
+
+Package: libatomic1
+Version: 13.3.0-r4
+Depends: libgcc1
+Provides: libatomic
+License: GPL-3.0-with-GCC-exception
+Section: libs
+URL: http://gcc.gnu.org/
+ABIVersion: 1
+Status: unknown hold not-installed
+Essential: yes
+Architecture: riscv64_riscv64
+Installed-Size: 30720
+Filename: libatomic1_13.3.0-r4_riscv64_riscv64.ipk
+Size: 8791
+SHA256sum: 3489d54216ad0155fcdadb19fe0855fbc524f1c0f8afa1d8cb57aad1bb0e576d
+Description:  Atomic support library
+
+Package: libgcc1
+Version: 13.3.0-r4
+Provides: libgcc
+License: GPL-3.0-with-GCC-exception
+Section: libs
+URL: http://gcc.gnu.org/
+ABIVersion: 1
+Status: unknown hold not-installed
+Essential: yes
+Architecture: riscv64_riscv64
+Installed-Size: 102400
+Filename: libgcc1_13.3.0-r4_riscv64_riscv64.ipk
+Size: 49794
+SHA256sum: 713b569beb32451050e3fbc5c6bc56d96c0a3d8f5a3d345eeac010af84598994
+Description:  GCC support library
+
+Package: libpthread
+Version: 1.2.5-r4
+Depends: libgcc1
+License: GPL-3.0-with-GCC-exception
+Section: libs
+URL: http://www.musl-libc.org/
+Status: unknown hold not-installed
+Essential: yes
+Architecture: riscv64_riscv64
+Installed-Size: 10240
+Filename: libpthread_1.2.5-r4_riscv64_riscv64.ipk
+Size: 912
+SHA256sum: 72da5b8b318fc034e10e79c735a57113f3de134d8f8900df4f398fa690dd0a06
+Description:  POSIX thread library
+
+Package: librt
+Version: 1.2.5-r4
+Depends: libpthread
+License: GPL-3.0-with-GCC-exception
+Section: libs
+URL: http://www.musl-libc.org/
+Status: unknown hold not-installed
+Essential: yes
+Architecture: riscv64_riscv64
+Installed-Size: 10240
+Filename: librt_1.2.5-r4_riscv64_riscv64.ipk
+Size: 918
+SHA256sum: 440634c01a534fdd332852d85cfee7cde8a4681eedd55a4ce1e671849afca5a7
+Description:  POSIX.1b RealTime extension library
+
+Package: libstdcpp6
+Version: 13.3.0-r4
+Provides: libstdcpp
+License: GPL-3.0-with-GCC-exception
+Section: libs
+URL: http://gcc.gnu.org/
+ABIVersion: 6
+Status: unknown hold not-installed
+Essential: yes
+Architecture: riscv64_riscv64
+Installed-Size: 1863680
+Filename: libstdcpp6_13.3.0-r4_riscv64_riscv64.ipk
+Size: 662285
+SHA256sum: d9598c667ee3b5cf7ed7e2afdee094b08763fd3eedda631b291779a5fe648da5
+Description:  GNU Standard C++ Library v3
+
