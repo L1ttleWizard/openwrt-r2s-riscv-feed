@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>OpenWrt Orange Pi RV2 RISC-V Feed (apk)</title>
+<title>OpenWrt Orange Pi R2S RISC-V Feed (apk)</title>
 <style>
 body{font-family:system-ui,sans-serif;max-width:900px;margin:2em auto;padding:0 1em;line-height:1.5;color:#222}
 code,pre{background:#f4f4f4;padding:2px 6px;border-radius:4px;font-size:0.95em}
@@ -13,25 +13,25 @@ table{border-collapse:collapse;width:100%}td,th{padding:6px 10px;border-bottom:1
 </style>
 </head>
 <body>
-<h1>OpenWrt Orange Pi RV2 RISC-V Feed</h1>
-<p>OpenWrt 24.10 firmware and package feed for the <strong>Orange Pi RV2</strong> (RISC-V, target <code>ky/riscv64</code>, profile <code>DEVICE_x1_orangepi-rv2</code>). Built from <a href="https://github.com/orangepi-xunlong/openwrt">orangepi-xunlong/openwrt</a> (branch <code>openwrt-24.10</code>). Package format is <strong>apk</strong> (<code>apk-mbedtls</code>), not opkg.</p>
+<h1>OpenWrt Orange Pi R2S RISC-V Feed</h1>
+<p>OpenWrt 24.10 firmware and package feed for the <strong>Orange Pi R2S</strong> (RISC-V, target <code>ky/riscv64</code>, profile <code>DEVICE_x1_orangepi-r2s</code>). Built from <a href="https://github.com/orangepi-xunlong/openwrt">orangepi-xunlong/openwrt</a> (branch <code>openwrt-24.10</code>). Package format is <strong>apk</strong> (<code>apk-mbedtls</code>), not opkg.</p>
 
 <h2>Firmware</h2>
 <ul>
-<li><a href="firmware/openwrt-ky-riscv64-x1_orangepi-rv2-squashfs-sysupgrade.img.gz">RV2 squashfs sysupgrade (recommended)</a></li>
-<li><a href="firmware/openwrt-ky-riscv64-x1_orangepi-rv2-ext4-sysupgrade.img.gz">RV2 ext4 sysupgrade</a></li>
+<li><a href="firmware/openwrt-ky-riscv64-x1_orangepi-r2s-squashfs-sysupgrade.img.gz">R2S squashfs sysupgrade (recommended, ~40 MB)</a></li>
+<li><a href="firmware/openwrt-ky-riscv64-x1_orangepi-r2s-ext4-sysupgrade.img.gz">R2S ext4 sysupgrade (~47 MB)</a></li>
 <li><a href="firmware/u-boot-x1/u-boot-opensbi.itb">u-boot + opensbi (FIT)</a></li>
-<li><a href="firmware/openwrt-ky-riscv64-x1_orangepi-rv2.manifest">image package manifest (277 packages)</a></li>
-<li><a href="firmware/sha256sums.txt">sha256sums.txt</a></li>
+<li><a href="firmware/openwrt-ky-riscv64-x1_orangepi-r2s.manifest">image package manifest (282 packages)</a></li>
+<li><a href="firmware/sha256sums">sha256sums</a></li>
 <li><a href="firmware/config.buildinfo">.config used for the build</a></li>
 </ul>
 
 <h3>Flashing to SD card</h3>
-<pre>gunzip -k openwrt-ky-riscv64-x1_orangepi-rv2-squashfs-sysupgrade.img.gz
-sudo dd if=openwrt-ky-riscv64-x1_orangepi-rv2-squashfs-sysupgrade.img \
+<pre>gunzip -k openwrt-ky-riscv64-x1_orangepi-r2s-squashfs-sysupgrade.img.gz
+sudo dd if=openwrt-ky-riscv64-x1_orangepi-r2s-squashfs-sysupgrade.img \
         of=/dev/sdX bs=4M conv=fsync status=progress
 sync</pre>
-<p>squashfs is recommended (read-only root + overlay, supports <code>firstboot && reboot</code> factory reset). ext4 is read-write, simpler for hacking.</p>
+<p>squashfs is recommended (read-only root + overlay, supports <code>firstboot &amp;&amp; reboot</code> factory reset). ext4 is read-write, simpler for hacking.</p>
 
 <h2>Package feed</h2>
 <p>Package format: <strong>apk</strong> (Alpine Package Keeper). Add the feeds to <code>/etc/apk/repositories</code> on your router:</p>
@@ -61,13 +61,14 @@ apk add &lt;package-name&gt;</pre>
 <p>Build-time apk signing key (already trusted by the firmware on first boot):</p>
 <ul><li><a href="keys/public-key.pem">public-key.pem</a></li></ul>
 
-<h2>What is in the image (=y, 277 packages)</h2>
+<h2>What is in the image (=y, 282 packages)</h2>
 <ul>
 <li>LuCI: luci-base, luci-mod-{network,status,system,admin-full}, luci-theme-material + bootstrap</li>
 <li>13 LuCI apps: adblock, aria2, ddns, firewall, https-dns-proxy, mwan3, nlbwmon, package-manager, samba4, sqm, transmission, ttyd, watchcat</li>
 <li>Web server: uhttpd + uhttpd-mod-ubus</li>
 <li>Wi-Fi: wpad-mbedtls, hostapd-utils, iw, iwinfo</li>
 <li>VPN: wireguard-tools, kmod-wireguard, tailscale</li>
+<li><strong>R2S Ethernet: kmod-r8169 (RTL8169 PCI), kmod-usb-net-rtl8152 (RTL8152 USB), r8169-firmware, r8152-firmware</strong></li>
 <li>Storage: kmod-fs-{ext4,vfat,ntfs3}, block-mount, e2fsprogs, dosfstools</li>
 <li>Utilities: nano, htop, curl, dropbear, dnsmasq</li>
 <li>Package manager: apk-mbedtls (use <code>apk add &lt;name&gt;</code> after boot)</li>
@@ -75,7 +76,8 @@ apk add &lt;package-name&gt;</pre>
 
 <h2>Notes</h2>
 <div class="warn">
-<strong>R2S vs RV2:</strong> the repo is named <code>openwrt-r2s-riscv-feed</code> for legacy reasons but currently hosts the RV2 build. Both devices share the same architecture (<code>riscv64_riscv64</code>) so the package files are interchangeable; only the firmware images and DTB differ.
+<strong>R2S vs RV2:</strong> this build is for the <strong>Orange Pi R2S</strong>, which has both RTL8169 PCI Gigabit Ethernet (onboard) and RTL8152 USB Ethernet. The RV2 only has RTL8152 USB Ethernet (no onboard PCI Ethernet). The package feed is the same (both use <code>riscv64_riscv64</code> arch), but firmware images and DTB differ.
 </div>
+<p>Repo: <a href="https://github.com/L1ttleWizard/openwrt-r2s-riscv-feed">L1ttleWizard/openwrt-r2s-riscv-feed</a></p>
 </body>
 </html>

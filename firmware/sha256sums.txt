@@ -1,3 +1,0 @@
-7cf645c23e1f7fa18014505771f3c24d01139302d243ac66a493d46e537cc220  openwrt-ky-riscv64-x1_orangepi-rv2-ext4-sysupgrade.img.gz
-e175e5c104a1bdfbf1a2884c4fc6a29c28ea8bfcb0387aa29429fd2b6dbc6d67  openwrt-ky-riscv64-x1_orangepi-rv2-squashfs-sysupgrade.img.gz
-391a30a1710f9a7e1d87cf3ce03421a4d4e20fad7578d5fc6f07ea20d71a08f2  u-boot-x1/u-boot-opensbi.itb
